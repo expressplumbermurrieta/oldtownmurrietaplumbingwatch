@@ -1,0 +1,40 @@
+site_name: Old Town Murrieta Plumbing Watch
+site_description: "Drain camera inspection explained for Murrieta homes, covering how it works, reading the video, buying or selling and when it is worth the price."
+docs_dir: docs
+use_directory_urls: true
+
+theme:
+  name: readthedocs
+  custom_dir: overrides
+  navigation_depth: 2
+  titles_only: true
+  sticky_navigation: true
+  collapse_navigation: false
+  locale: en
+
+nav:
+  - Home: index.md
+  - Camera Inspection: camera-drain-inspection-what-it-shows-and-when-it-is-worth-doing.md
+  - How the Camera Works: how-a-drain-camera-works-equipment-recording-and-locating.md
+  - Reading the Video: reading-a-drain-camera-video-roots-cracks-offsets-and-bellies.md
+  - Buying or Selling: camera-inspection-when-buying-or-selling-a-home.md
+  - Worth-It Calculator: camera-inspection-worth-it-calculator.md
+  - About: about.md
+  - Contact: contact.md
+  - Privacy and Disclaimer: privacy.md
+
+markdown_extensions:
+  - tables
+  - attr_list
+  - md_in_html
+  - admonition
+  - toc:
+      permalink: false
+
+extra_css:
+  - assets/css/extra.css
+
+extra_javascript:
+  - assets/js/site.js
+
+copyright: "&copy; 2026 Old Town Murrieta Plumbing Watch. All rights reserved."
